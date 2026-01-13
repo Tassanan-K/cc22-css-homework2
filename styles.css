@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Open Sans", sans-serif;
+}
+
+.box1 {
+    display: flex; 
+    /* background-color: lightblue; */
+    justify-content: end;
+    margin-right: 15%;
+    color: white;
+    font-size: 15px;
+}
+
+.box2 {
+    text-align: center;
+    margin-top: 200px;
+    font-size: 30px;
+    color: white;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.container {
+    padding: 1px;
+    background-color: green;
+    height: 80vh;
+    text-align: center;
+    background-image: url('https://images.pexels.com/photos/2078266/pexels-photo-2078266.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.bar-text {
+    /* text-align: center; */
+    font-size: 15px;
+    /* margin-top: 300px; */
+    margin-top: 10px;
+    color: white;
+    word-spacing: 3px;
+    letter-spacing: 2px;
+}
+
+.bar-area {
+    /* background-color: lightcoral; */
+    color: white;
+}
+
+.bar {
+    width: 400px;
+    height: 7px;
+    background-color: white;
+    margin-inline: auto;
+    box-shadow: 6px 8px 14px 0px rgba(0,0,0,0.85);
+}
+
+.bar2 {
+    background-color: lightblue;
+    width: 75%;
+    height: 7px;
+}
+
+.bar-number {
+    display: flex;
+    width: 400px;
+    /* background-color: lime; */
+    justify-content: space-between;
+    margin-inline: auto;
+    font-size: 15px;
+    letter-spacing: normal;
+}
+
+.button {
+    margin-top: 80px; 
+    background-color: lightblue;
+    border: none;
+    padding: 6px 20px;
+    /* margin-left: 590px; */
+    align-items: center;
+}
+
+.icon {
+    /* background-color: lightsalmon; */
+    margin-top: 30px;
+    width: 40px;
+    margin-inline: 5px;
+    border: solid 2px;
+    border-radius: 50%;
+    border-color: white;
+}
+
+.hr {
+    margin-top: 140px;
+}
+
+.bar3 {
+    width: 70%;
+    height: 1px;
+    background-color: grey;
+    margin-top: 150px;
+    margin-inline: auto;
+}
+
+.last-text {
+margin-top: 5px;
+color: grey;
+font-size: 15px;
+}
+    
